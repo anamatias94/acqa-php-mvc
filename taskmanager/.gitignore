@@ -1,0 +1,9 @@
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+
+# Configuração local (opcional: descomente se não quiser versionar credenciais)
+# config/config.php
+
+# Logs e temporários
+*.log
